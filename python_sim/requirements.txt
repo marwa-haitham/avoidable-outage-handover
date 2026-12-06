@@ -1,0 +1,7 @@
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+matplotlib>=3.7
+torch>=2.2
+gymnasium>=0.29
+# optional: stable-baselines3>=2.3  (to train SB3 agents on ai/rl_env.py)
