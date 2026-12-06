@@ -1,0 +1,16 @@
+Profile,KPI,MATLAB_mean,MATLAB_n,Python_mean,Python_n,rel_diff_pct
+cyclist,HOperUser,44.015,30,44.423,10,0.927
+cyclist,PPcount,387.933,30,388.8,10,0.223
+cyclist,FailCount,45.6,30,44.1,10,-3.289
+cyclist,Outage_pct,24.5,30,24.158,10,-1.393
+cyclist,P05_dB,14.757,30,14.748,10,-0.064
+vehicular,HOperUser,69.858,30,71.85,10,2.851
+vehicular,PPcount,506.8,30,488.4,10,-3.631
+vehicular,FailCount,73.533,30,73.1,10,-0.589
+vehicular,Outage_pct,29.745,30,29.604,10,-0.474
+vehicular,P05_dB,16.698,30,17.215,10,3.099
+urbanMulti,HOperUser,47.484,30,48.175,10,1.455
+urbanMulti,PPcount,406.8,30,400.3,10,-1.598
+urbanMulti,FailCount,49.0,30,52.2,10,6.531
+urbanMulti,Outage_pct,25.361,30,24.948,10,-1.63
+urbanMulti,P05_dB,13.782,30,13.858,10,0.551

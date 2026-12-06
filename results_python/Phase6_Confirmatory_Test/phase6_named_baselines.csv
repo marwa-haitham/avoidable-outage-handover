@@ -1,0 +1,5 @@
+,HOperUser,PPcount,FailCount,RLFrate_per1000UEh,Outage_pct,P05_dB
+"Optimized Static A3 (H3, TTT1.024)",35.472,359.633,38.5,1386.0,23.072,13.171
+"AI-A LSTM (dHmax 0.75, Design A)",34.864,333.367,38.433,1383.6,23.496,13.139
+PPO (mean of 4 agents),29.401,166.1,31.158,1121.7,24.268,13.156
+PPO between-agent SD,0.749,20.602,1.041,37.468,0.217,0.005

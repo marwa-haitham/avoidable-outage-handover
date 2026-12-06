@@ -1,0 +1,5 @@
+Variant,PP_gap_pct,Fail_gap_pct
+"Full PPO (ΔH + TTT, all features) 4 seeds",-17.95,2.37
+No HO-history features,-4.86,2.79
+Hysteresis only,-3.15,4.04
+TTT only,3.51,5.41
